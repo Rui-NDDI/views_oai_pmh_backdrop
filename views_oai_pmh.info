@@ -1,0 +1,8 @@
+name = Views OAI-PMH
+description = "Views plugins to publish data through the OAI-PMH protocol."
+
+package = Views
+backdrop = 1.x
+type = module
+
+dependencies[] = views

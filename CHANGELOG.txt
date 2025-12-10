@@ -1,0 +1,132 @@
+Views OAI-PMH 7.x-3.1, 2019-05-10
+---------------------------------
+Changes since 7.x-3.0:
+
+- #3051974 by adriancid: Add element liensimple to standard erudit article.
+- #3044070 by adriancid: Add the notegen element for Erudit standard.
+
+Views OAI-PMH 7.x-3.0, 2019-03-07
+---------------------------------
+Changes since 7.x-3.0-alpha1:
+
+- #3038414 by adriancid: Add a project sponsors to the README.txt file.
+- #3026885 by adriancid: Allow to map idproprio for article element in erudit
+  format.
+- #3009672 by adriancid: Fix coding standard format.
+- #3009653: Empty attributes are shown even if the option 'Hide if empty' is
+  checked.
+- #3009572 by adriancid: Element biblio in erudit standard is not shown
+  correctly.
+- #3008737 by adriancid: Element notebio in erudit standard is not shown
+  correctly.
+- #3004668 by adriancid: The nompers element is not shown correctly in standard
+  Erudit.
+- #3002622 by adriancid: Add attributes nom and version to element schema.
+- #3002035 by adriancid: Add the ordseq root attribute to the erudit format.
+- #2996251 by adriancid: Create the CHANGELOG.txt file.
+- #2995961 by adriancid: Update the README.txt file.
+- #2989995 by adriancid: Allow the root element to have attributes.
+- #2980795 by adriancid: Define elements with multiple values in erudit 
+  standard.
+- #2980794 by adriancid: Define empty properties for root element in erudit 
+  standard.
+- #2976409 by adriancid: Define the element's attributes for the standard
+  Erudit.
+- #2975127 by adriancid: Define the elements for the standard Erudit.
+- #2969055 by adriancid: Create the metadata format Erudit.
+- #2959693 by adriancid: Remove the LICENSE.
+- #2955090 by adriancid: Fix coding standard format.
+- #2955063 by adriancid: There must be no blank line following an inline 
+  comment.
+
+Views OAI-PMH 7.x-3.0-alpha1, 2018-03-21
+----------------------------------------
+Changes since 7.x-2.0-rc3:
+
+- by David Lesieur: Fix #3: Avoid dereferencing returned array (that's 
+  incompatible with PHP 5.3).
+- by David Lesieur: Do not output attribute when value is empty and field's 
+  'Hide if empty' option is enabled.
+- by David Lesieur: Allow customization of metadata prefixes.
+- by David Lesieur: Remove misleading documentation. Closes #2.
+- by David Lesieur: Add the 'oai-identifier' description container in response 
+  to Identify requests.
+- by David Lesieur: Fix typo in README.
+- by David Lesieur: Fix attributes getting rejected from dc:subject elements in 
+  ETD-MS format.
+- by David Lesieur: Add project home to README.
+- by David Lesieur: Update README.
+- by David Lesieur: Update default view.
+- by David Lesieur: Avoid overly long titles in mappings form.
+- by David Lesieur: Add ETD-MS support.
+- by David Lesieur: Fix #1: DOMXPath 'Undefined namespace prefix' warnings. 
+  Fix some notices as well.
+- by David Lesieur: Remove unwanted whitespaces.
+- by David Lesieur: Add mention of changes to the theming layer.
+- by David Lesieur: Add hook for altering metadata formats provided by other 
+  modules.
+- by David Lesieur: Fix attributes not getting properly consumed by some 
+  elements.
+- by David Lesieur: Prevent attributes from spilling to elements they were not 
+  intended for, after encountering empty fields.
+- by David Lesieur: Add missing subelements to MODS' <languageOfCataloging> 
+  element.
+- by David Lesieur: Repeat the <subject> element in MODS when there are multiple 
+  values.
+- by David Lesieur: Repeat the <language> element in MODS when there are 
+  multiple values.
+- by David Lesieur: Fix broken URL.
+- by David Lesieur: Add info about pager setting.
+- by David Lesieur: Fix word getting stripped from Markdown output.
+- by David Lesieur: Have no attributes on the request element upon badVerb or 
+  badArgument errors, per the OAI-PMH guidelines.
+- by David Lesieur: Initial code.
+- by David Lesieur: Initial commit.
+
+Views OAI-PMH 7.x-2.0-rc3, 2014-11-17
+-------------------------------------
+Changes since 7.x-2.0-rc2:
+
+- by PsycleInteractive: Fix warnings in PHP 5.4.
+
+Views OAI-PMH 7.x-2.0-rc2, 2014-02-22
+-------------------------------------
+Changes since 7.x-2.0-rc1:
+
+- by PsycleInteractive: Fix bug with redemption token.
+- by rjerome: fixed validation errors and resumption token handling.
+
+Views OAI-PMH 7.x-2.0-rc1, 2013-05-20
+-------------------------------------
+Changes since 7.x-1.0:
+
+- by PsycleInteractive: This updated version of the module includes greatly
+  expanded support for templating the OAI fields. Support for repeating XML
+  elements has been added, along with more generic mappable OAI fields which 
+  make creating your desired OAI output much easier.
+- by PsycleInteractive: This is a Drupal 7 port of the 6.2 verion of the module.
+
+Views OAI-PMH 7.x-1.0, 2012-12-11
+---------------------------------
+Changes since 7.x-1.0-beta1:
+
+- by rjerome: Fixed: Honour Accept-Encoding HTTP headder for gzip 
+  encoding http://drupal.org/node/1864010 .
+- by rjerome: Updated default display to include keywords, depends on.
+- by rjerome: Formatting cleanup.
+- by rjerome: removed License.txt.
+- by rjerome: changed row "type" definition so Dublin Core Fields row type is 
+  not available in other styles.
+- by rjerome: fixed: An invalid XML character (Unicode: 0xb) was found in the 
+  element content of the document.
+- by rjerome: fixed issue with verb=identifiy call.
+- by rjerome: removed extra (redundant) semicolon.
+- by rjerome: fixed: Errors From Theme Functions Using Pass-By-Reference;
+  http://drupal.org/node/1266708 .
+- by rjerome: added some checks for missing array indexes.
+- by rjerome: fixed: error code="badArgument" http://drupal.org/node/1238240 .
+- by rjerome: tagged beta.
+
+Views OAI-PMH 7.x-1.0-beta1, 2011-06-25
+---------------------------------------
+- Initial release.
